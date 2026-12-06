@@ -96,14 +96,15 @@ gulp.task('js', function () {
 })
 
 // Images
+// gulp 5 reads src() as UTF-8 by default, which corrupts binary files
 gulp.task('img', function () {
-    return gulp.src('./src/img/**/*.+(jpg|jpeg|gif|png)')
+    return gulp.src('./src/img/**/*.+(jpg|jpeg|gif|png)', { encoding: false })
         .pipe(gulp.dest(`${output[env]}/img`))
 })
 
 // Favicons
 gulp.task('favicon', function () {
-    return gulp.src('./src/favicons/*')
+    return gulp.src('./src/favicons/*', { encoding: false })
         .pipe(gulpif(env === 'production', gulp.dest(output[env])))
 })
 
