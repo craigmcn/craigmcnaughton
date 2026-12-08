@@ -24,6 +24,11 @@
 - Added `/.well-known/security.txt` (RFC 9116): source in `src/well-known/`, copied by the `well-known` gulp task
 - Contact is `security@craigmcn.com` (covered by the Fastmail `*@craigmcn.com` catch-all)
 
+## Completed (2026-12-08)
+
+- Added CI (`.github/workflows/test.yml`): `npm ci` → `npm run build` → `npm run check:proxies`, on PRs, weekly (Mon 06:17 UTC) and manually
+- `scripts/check-proxies.mjs` fetches the Netlify origin of every `/<app>/*` rule in `netlify.toml` and fails on any non-2xx
+
 ## Next / In Progress
 
 - None
@@ -35,6 +40,9 @@
 - Dropped `section--alt` per-section modifier in favour of the parent `sections--alternating` class — cleaner, single source of truth for the alternating style
 - **security.txt served by Netlify, not Cloudflare** — Cloudflare's Security.txt feature only works on proxied hostnames, and apex/`www` are DNS-only to Netlify. Ignore Cloudflare's "Security.txt not configured" alert
 - **Renew `Expires` in security.txt before 2027-10-01** — RFC 9116 says it should be under a year out; a stale file is treated as invalid
+
+- **Proxy check skips non-app rules** — `/assets/*` (CDN) and `/api/exchange-rates/*` only serve specific paths, so their root 404s by design; the check covers single-segment `/<app>/*` rules to `*.netlify.app`
+- **Weekly CI run matters here** — a proxied app's Netlify site can vanish with no change in this repo; the schedule catches that
 
 ## Open Questions
 
