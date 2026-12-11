@@ -11,6 +11,12 @@ status = 200
 force = true
 
 [[redirects]]
+from = "/booking-demo/*"
+to = "https://leafy-marshmallow-fba31a.netlify.app/booking-demo/:splat"
+status = 200
+force = true
+
+[[redirects]]
 from = "/colours/*"
 to = "https://priceless-payne-88b1ed.netlify.app/colours/:splat"
 status = 200
