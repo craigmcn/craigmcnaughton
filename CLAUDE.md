@@ -46,6 +46,7 @@
 - Kept **AWS badge on currency** — project uses a custom AWS API Gateway reverse proxy for an HTTP-only exchange rate API
 - Replaced HTML5/JavaScript with React/TypeScript for projects that had fully migrated (colours, order) rather than adding alongside the old badges
 - Dropped `section--alt` per-section modifier in favour of the parent `sections--alternating` class — cleaner, single source of truth for the alternating style
+  - The image side follows it too: `.sections--alternating > .portfolio:nth-of-type(even)` in `src/styles/index.css` uses the same selector albertcss shades with. The old `.section--alt.portfolio` rule silently stopped matching when the classes were removed
 - **security.txt served by Netlify, not Cloudflare** — Cloudflare's Security.txt feature only works on proxied hostnames, and apex/`www` are DNS-only to Netlify. Ignore Cloudflare's "Security.txt not configured" alert
 - **Renew `Expires` in security.txt before 2027-10-01** — RFC 9116 says it should be under a year out; a stale file is treated as invalid
 
