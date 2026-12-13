@@ -2,7 +2,7 @@
     {
         "category": "Frontend",
         "skills": [
-            "React", "Redux", "Redux Toolkit", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "CSS Modules", "SCSS"
+            "React", "Redux", "Redux Toolkit", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "Hotwire (Turbo, Stimulus)", "Tailwind CSS", "Bootstrap", "CSS Modules", "SCSS"
         ]
     },
     {
@@ -20,7 +20,7 @@
     {
         "category": "Testing & Tooling",
         "skills": [
-            "React Testing Library", "Cypress", "Webpack", "Vite", "GitHub Actions", "Git", "ESLint"
+            "React Testing Library", "Vitest", "Playwright", "axe-core", "Cypress", "Webpack", "Vite", "GitHub Actions", "Git", "ESLint"
         ]
     }
 ]

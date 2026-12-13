@@ -29,6 +29,13 @@
 - Added CI (`.github/workflows/test.yml`): `npm ci` → `npm run build` → `npm run check:proxies`, on PRs, weekly (Mon 06:17 UTC) and manually
 - `scripts/check-proxies.mjs` fetches the Netlify origin of every `/<app>/*` rule in `netlify.toml` and fails on any non-2xx
 
+## Completed (2026-12-13)
+
+- Added **stimulus-snippets** as the first portfolio section (links to stimulus-snippets.dev, not a proxied app), with a 2560×1440 screenshot in `src/img/`
+  - First Rails-side project on the page; the others are React or vanilla JS, so it leads
+  - Tech badges: Stimulus, Rails, JavaScript, Astro, Vitest
+- Resume: stimulus-snippets.dev added to Projects and Portfolio; skills gained Hotwire (Turbo, Stimulus), Vitest, Playwright and axe-core
+
 ## Next / In Progress
 
 - None
