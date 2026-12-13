@@ -41,7 +41,8 @@
         gap: 1rem;
     }
 
-    .section--alt.portfolio {
+    /* Same selector albertcss uses to shade alternate sections, so the image flips sides with the background */
+    .sections--alternating > .portfolio:nth-of-type(even) {
         grid-template-areas: "heading linkImage" "content linkImage" "attributes attributes";
     }
 }

@@ -29,6 +29,14 @@
 - Added CI (`.github/workflows/test.yml`): `npm ci` → `npm run build` → `npm run check:proxies`, on PRs, weekly (Mon 06:17 UTC) and manually
 - `scripts/check-proxies.mjs` fetches the Netlify origin of every `/<app>/*` rule in `netlify.toml` and fails on any non-2xx
 
+## Completed (2026-12-13)
+
+- Added **stimulus-snippets** as the second portfolio section, after Albert CSS (links to stimulus-snippets.dev, not a proxied app), with a 2560×1440 screenshot in `src/img/`
+  - Tech badges: Stimulus, Rails, JavaScript, Astro, Vitest
+- Reordered the portfolio: Albert CSS, stimulus-snippets, currency, colours, unixtime, markdown, order, math-tiles, number-magic, sudoku, words, cryptogram
+- Added **Queen Bee** and **Wordle Helper** at the end (React, TypeScript, Vite, Vitest), with 2560×1440 screenshots of the live apps with an example puzzle entered
+- Resume: stimulus-snippets.dev added to Projects and Portfolio; skills gained Hotwire (Turbo, Stimulus), Vitest, Playwright and axe-core
+
 ## Next / In Progress
 
 - None
@@ -38,6 +46,7 @@
 - Kept **AWS badge on currency** — project uses a custom AWS API Gateway reverse proxy for an HTTP-only exchange rate API
 - Replaced HTML5/JavaScript with React/TypeScript for projects that had fully migrated (colours, order) rather than adding alongside the old badges
 - Dropped `section--alt` per-section modifier in favour of the parent `sections--alternating` class — cleaner, single source of truth for the alternating style
+  - The image side follows it too: `.sections--alternating > .portfolio:nth-of-type(even)` in `src/styles/index.css` uses the same selector albertcss shades with. The old `.section--alt.portfolio` rule silently stopped matching when the classes were removed
 - **security.txt served by Netlify, not Cloudflare** — Cloudflare's Security.txt feature only works on proxied hostnames, and apex/`www` are DNS-only to Netlify. Ignore Cloudflare's "Security.txt not configured" alert
 - **Renew `Expires` in security.txt before 2027-10-01** — RFC 9116 says it should be under a year out; a stale file is treated as invalid
 

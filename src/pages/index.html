@@ -49,6 +49,42 @@
 
     <section class="section portfolio">
         <h2 class="portfolio__heading">
+            <a href="https://stimulus-snippets.dev">stimulus-snippets</a>
+            <small class="text--muted">Stimulus controllers for Ruby on Rails</small>
+        </h2>
+
+        <a class="portfolio__link" href="https://stimulus-snippets.dev">
+            <img class="portfolio__image img img--default" src="./img/stimulus-snippets.png" width="320"
+                height="180" alt="The stimulus-snippets documentation site, with components grouped by category">
+        </a>
+
+        <div class="portfolio__content">
+            <p>A library of 23 copy-pasteable Stimulus JS controllers for Rails apps, in the spirit of
+                <a href="https://ui.shadcn.com">shadcn/ui</a>: not a package to install, just files you own. It covers
+                forms and validation, sortable and selectable tables, upload previews and progress, and accessible
+                tabs and accordions.</p>
+            <p>Every controller has a Vitest suite (348 tests) and an automated axe-core accessibility check, and
+                documents its ARIA and keyboard behavior. The documentation site is built with Astro, and
+                <a href="https://github.com/craigmcn/stimulus-snippets-demo">a small Rails 8 demo app</a> runs
+                each controller in a real browser.</p>
+        </div>
+
+        <ul class="portfolio__attributes">
+            <li><img src="https://img.shields.io/badge/Stimulus-77E8B9?style=for-the-badge&logo=stimulus&logoColor=black"
+                alt="Stimulus"></li>
+            <li><img src="https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white"
+                alt="Ruby on Rails"></li>
+            <li><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
+                alt="JavaScript"></li>
+            <li><img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white"
+                alt="Astro"></li>
+            <li><img src="https://img.shields.io/badge/VITEST-52730D?style=for-the-badge&logo=Vitest&logoColor=white"
+                alt="Vitest"></li>
+        </ul>
+    </section>
+
+    <section class="section portfolio">
+        <h2 class="portfolio__heading">
             <a href="/currency/">Currency converter</a>
         </h2>
 
@@ -94,33 +130,32 @@
 
     <section class="section portfolio">
         <h2 class="portfolio__heading">
-            <a href="/markdown/">Markdown parser</a>
+            <a href="/colours/">Colour contrast and opacity tool</a>
         </h2>
 
-        <a class="portfolio__link" href="/markdown/">
-            <img class="portfolio__image img img--default" src="./img/markdown.png" width="320">
+        <a class="portfolio__link" href="/colours/">
+            <img class="portfolio__image img img--default" src="./img/colours.png" width="320">
         </a>
 
         <div class="portfolio__content">
-            <p>I&rsquo;m awkwardly in love with <a href="https://daringfireball.net/projects/markdown/">Markdown</a>,
-                but I&rsquo;m never
-                completely confident I get it right. I first built a parser that put the resulting HTML secondary,
-                but over time wanted to convert from HTML to Markdown. The library I was already using, <a
-                    href="http://showdownjs.com/">Showdown</a>, already provided the two-way functionality, I just
-                needed the interface.</p>
+            <p>I don&rsquo;t recall exactly the problem, but I believe in part of my work I was trying to
+                differentiate elements and components with a limited colour palette. I found I needed to check
+                regularly whether a colour combination provided enough contrast to be accessible. I found a number
+                of tools, but nothing I really liked. I ended up building my own.</p>
+            <p>The next thing was personal. I found myself regularly trying to figure out a colour that was the
+                result of a semi-transparent foreground colour over an opaque background. Once I worked out the
+                calculations, it was a simple matter of building an interface for the variables.</p>
         </div>
 
         <ul class="portfolio__attributes">
-            <li><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"
-                    alt="HTML5"></li>
-            <li><img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white"
-                    alt="CSS"></li>
+            <li><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
+                    alt="React"></li>
             <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
                     alt="TypeScript"></li>
-            <li><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
+            <li><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"
+                    alt="SASS"></li>
+            <li><img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
                     alt="Vite"></li>
-            <li><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white"
-                    alt="Markdown"></li>
         </ul>
     </section>
 
@@ -155,21 +190,49 @@
 
     <section class="section portfolio">
         <h2 class="portfolio__heading">
-            <a href="/colours/">Colour contrast and opacity tool</a>
+            <a href="/markdown/">Markdown parser</a>
         </h2>
 
-        <a class="portfolio__link" href="/colours/">
-            <img class="portfolio__image img img--default" src="./img/colours.png" width="320">
+        <a class="portfolio__link" href="/markdown/">
+            <img class="portfolio__image img img--default" src="./img/markdown.png" width="320">
         </a>
 
         <div class="portfolio__content">
-            <p>I don&rsquo;t recall exactly the problem, but I believe in part of my work I was trying to
-                differentiate elements and components with a limited colour palette. I found I needed to check
-                regularly whether a colour combination provided enough contrast to be accessible. I found a number
-                of tools, but nothing I really liked. I ended up building my own.</p>
-            <p>The next thing was personal. I found myself regularly trying to figure out a colour that was the
-                result of a semi-transparent foreground colour over an opaque background. Once I worked out the
-                calculations, it was a simple matter of building an interface for the variables.</p>
+            <p>I&rsquo;m awkwardly in love with <a href="https://daringfireball.net/projects/markdown/">Markdown</a>,
+                but I&rsquo;m never
+                completely confident I get it right. I first built a parser that put the resulting HTML secondary,
+                but over time wanted to convert from HTML to Markdown. The library I was already using, <a
+                    href="http://showdownjs.com/">Showdown</a>, already provided the two-way functionality, I just
+                needed the interface.</p>
+        </div>
+
+        <ul class="portfolio__attributes">
+            <li><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"
+                    alt="HTML5"></li>
+            <li><img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white"
+                    alt="CSS"></li>
+            <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
+                    alt="TypeScript"></li>
+            <li><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
+                    alt="Vite"></li>
+            <li><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white"
+                    alt="Markdown"></li>
+        </ul>
+    </section>
+
+    <section class="section portfolio">
+        <h2 class="portfolio__heading">
+            <a href="/order/">Speaking order generator</a>
+        </h2>
+
+        <a class="portfolio__link" href="/order/">
+            <img class="portfolio__image img img--default" src="./img/order.png" width="320">
+        </a>
+
+        <div class="portfolio__content">
+            <p>We have so many meetings at work where everybody gets a chance to speak, and there&rsquo;s always a huge 
+                wait to decide who wants to go first and then who goes next. This simplifies the process. Enter the 
+                names of the participants and generate the random order.</p>
         </div>
 
         <ul class="portfolio__attributes">
@@ -177,8 +240,8 @@
                     alt="React"></li>
             <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
                     alt="TypeScript"></li>
-            <li><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"
-                    alt="SASS"></li>
+            <li><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"
+                    alt="Tailwind CSS"></li>
             <li><img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
                     alt="Vite"></li>
         </ul>
@@ -218,6 +281,62 @@
 
     <section class="section portfolio">
         <h2 class="portfolio__heading">
+            <a href="/number-magic/">Number Magic</a>
+        </h2>
+
+        <a class="portfolio__link" href="/number-magic/">
+            <img class="portfolio__image img img--default" src="./img/number-magic.png" width="320">
+        </a>
+
+        <div class="portfolio__content">
+            <p>This game came in a Christmas cracker. Equipped with a series of cards, each with a series of numbers,
+                the magician has a participant pick a number between 1 and 64. The magician then presents each card and
+                asks if the participant's number is on the card. Once all the cards have been viewed, the magician then
+                tells the participant their number. But a magician never reveals their secrets.</p>
+        </div>
+
+        <ul class="portfolio__attributes">
+            <li><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
+                alt="React"></li>
+            <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
+                alt="TypeScript"></li>
+            <li><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"
+                alt="SASS"></li>
+            <li><img src="https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=fontawesome&logoColor=white"
+                alt="FontAwesome"></li>
+            <li><img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
+                alt="Vite"></li>
+            <li><img src="https://img.shields.io/badge/VITEST-52730D?style=for-the-badge&logo=Vitest&logoColor=white"
+                alt="Vitest"></li>                
+        </ul>
+    </section>
+
+    <section class="section portfolio">
+        <h2 class="portfolio__heading">
+            <a href="/sudoku/">Sudoku</a>
+        </h2>
+
+        <a class="portfolio__link" href="/sudoku/">
+            <img class="portfolio__image img img--default" src="./img/sudoku.png" width="320">
+        </a>
+
+        <div class="portfolio__content">
+            <p>A browser-based Sudoku game with four difficulty levels. Features include pencil marks for candidate
+                tracking, unlimited undo, hints, and a built-in timer to track your solve time.</p>
+        </div>
+
+        <ul class="portfolio__attributes">
+            <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
+                alt="TypeScript"></li>
+            <li><img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
+                alt="Vite"></li>
+            <li><img src="https://img.shields.io/badge/VITEST-52730D?style=for-the-badge&logo=Vitest&logoColor=white"
+                alt="Vitest"></li>
+        </ul>
+    </section>
+
+    <section class="section portfolio">
+        <h2 class="portfolio__heading">
             <a href="/words/">Words</a>
         </h2>
 
@@ -227,9 +346,8 @@
 
         <div class="portfolio__content">
             <p>Credit where credit is due, the game play idea here and letter dice
-                values come from
-                <a href="http://wonderfulwordweaving.com/">Wonderful Word
-                    Weaving</a>.
+                values come from a game my Mom owns, called Wonderful Word Weaving.
+                (Their website has since disappeared, so goes the world.)
             </p>
             <p>When I first saw the game played, with letter dice rolled out and
                 words being constructed, as with Math tiles, I saw a fairly simple web app. I might have
@@ -286,45 +404,20 @@
 
     <section class="section portfolio">
         <h2 class="portfolio__heading">
-            <a href="/order/">Speaking order generator</a>
+            <a href="/queen-bee/">Queen Bee</a>
         </h2>
 
-        <a class="portfolio__link" href="/order/">
-            <img class="portfolio__image img img--default" src="./img/order.png" width="320">
+        <a class="portfolio__link" href="/queen-bee/">
+            <img class="portfolio__image img img--default" src="./img/queen-bee.png" width="320"
+                height="180" alt="Queen Bee, with a puzzle&rsquo;s seven letters entered and a grid of word counts by starting letter and length">
         </a>
 
         <div class="portfolio__content">
-            <p>We have so many meetings at work where everybody gets a chance to speak, and there&rsquo;s always a huge 
-                wait to decide who wants to go first and then who goes next. This simplifies the process. Enter the 
-                names of the participants and generate the random order.</p>
-        </div>
-
-        <ul class="portfolio__attributes">
-            <li><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
-                    alt="React"></li>
-            <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
-                    alt="TypeScript"></li>
-            <li><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"
-                    alt="Tailwind CSS"></li>
-            <li><img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
-                    alt="Vite"></li>
-        </ul>
-    </section>
-
-    <section class="section portfolio">
-        <h2 class="portfolio__heading">
-            <a href="/number-magic/">Number Magic</a>
-        </h2>
-
-        <a class="portfolio__link" href="/number-magic/">
-            <img class="portfolio__image img img--default" src="./img/number-magic.png" width="320">
-        </a>
-
-        <div class="portfolio__content">
-            <p>This game came in a Christmas cracker. Equipped with a series of cards, each with a series of numbers,
-                the magician has a participant pick a number between 1 and 64. The magician then presents each card and
-                asks if the participant's number is on the card. Once all the cards have been viewed, the magician then
-                tells the participant their number. But a magician never reveals their secrets.</p>
+            <p>A helper for the NYT Spelling Bee. Enter the puzzle&rsquo;s centre and outer letters to get the same
+                hints the NYT gives: how many words, points and pangrams there are, a grid of word counts by starting
+                letter and length, and a two-letter list. The word list stays hidden until you ask for it, so you can
+                still find the words yourself. It&rsquo;s built from nearly 3,000 past puzzles and checked for new
+                ones twice a week.</p>
         </div>
 
         <ul class="portfolio__attributes">
@@ -332,32 +425,32 @@
                 alt="React"></li>
             <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
                 alt="TypeScript"></li>
-            <li><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"
-                alt="SASS"></li>
-            <li><img src="https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=fontawesome&logoColor=white"
-                alt="FontAwesome"></li>
             <li><img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
                 alt="Vite"></li>
             <li><img src="https://img.shields.io/badge/VITEST-52730D?style=for-the-badge&logo=Vitest&logoColor=white"
-                alt="Vitest"></li>                
+                alt="Vitest"></li>
         </ul>
     </section>
 
     <section class="section portfolio">
         <h2 class="portfolio__heading">
-            <a href="/sudoku/">Sudoku</a>
+            <a href="/wordle-helper/">Wordle Helper</a>
         </h2>
 
-        <a class="portfolio__link" href="/sudoku/">
-            <img class="portfolio__image img img--default" src="./img/sudoku.png" width="320">
+        <a class="portfolio__link" href="/wordle-helper/">
+            <img class="portfolio__image img img--default" src="./img/wordle-helper.png" width="320"
+                height="180" alt="Wordle Helper, with one guess entered and its letters marked grey, yellow and green above the ten words still possible">
         </a>
 
         <div class="portfolio__content">
-            <p>A browser-based Sudoku game with four difficulty levels. Features include pencil marks for candidate
-                tracking, unlimited undo, hints, and a built-in timer to track your solve time.</p>
+            <p>Enter your Wordle guesses and mark each letter grey, yellow or green to see which words are still
+                possible. The remaining words are ranked by how common their letters are among the other
+                candidates, as a stand-in for real answer data.</p>
         </div>
 
         <ul class="portfolio__attributes">
+            <li><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
+                alt="React"></li>
             <li><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
                 alt="TypeScript"></li>
             <li><img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=Vite&logoColor=white"
