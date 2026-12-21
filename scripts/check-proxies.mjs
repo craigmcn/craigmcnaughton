@@ -31,7 +31,7 @@ const results = await Promise.all(
         try {
             const res = await fetch(url, {
                 redirect: 'follow',
-                signal: AbortSignal.timeout(15000),
+                signal: AbortSignal.timeout(20000),
             })
             return { from, url, status: res.status, ok: res.ok }
         } catch (err) {
