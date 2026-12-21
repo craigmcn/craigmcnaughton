@@ -1,18 +1,18 @@
 [
     {
-        "title": "Senior software developer",
+        "title": "Senior Software Developer",
         "organization": "Animikii",
         "location": "Victoria, BC",
         "dates": "October 2021 to December 2026",
         "lede": [
-            "Technical lead for a large learning management system built with React and Ruby on Rails."
+            "Technical lead for a React and Ruby on Rails learning management system serving ~1,000 learners a week across 4 organizations and ~12 course types."
         ],
         "duties": [
-            "Designed reusable React component architecture supporting maintainable UI development.",
-            "Defined frontend architecture patterns for component design and state management.",
-            "Implemented frontend components from Figma design systems.",
-            "Led modernization of legacy applications from Ruby on Rails 3 to Rails 7.",
-            "Mentored junior developers and collaborated with designers and product stakeholders."
+            "Led a team of 3 developers and mentored 2, working with designers and product stakeholders to plan and ship features.",
+            "Upgraded the platform from Rails 3 to Rails 7 (four major versions) in 3 months, adding ~200 tests to catch regressions.",
+            "Designed and built a searchable help documentation system inside the LMS, replacing an unmaintained shared folder and a hard-to-search course module.",
+            "Defined the React component architecture and state management patterns, building reusable components from the Figma design system.",
+            "Built accessible interfaces to WCAG standards, with full keyboard navigation and ARIA support."
         ],
         "technologies": ["React", "Redux", "JavaScript", "Ruby on Rails", "PostgreSQL", "Webpack", "GitHub Actions"]
     },
@@ -22,23 +22,21 @@
         "location": "Victoria, BC",
         "dates": "October 2019 to October 2021",
         "duties": [
-            "Developed responsive interfaces using React, Redux, and TypeScript.",
-            "Integrated frontend applications with REST-based microservices.",
-            "Collaborated with designers and product teams to deliver user-focused features.",
-            "Contributed to backend services using C# and .NET."
+            "Built responsive interfaces in React, Redux and TypeScript for BC's online post-secondary application service.",
+            "Integrated frontend applications with REST microservices and contributed to backend services in C# and .NET.",
+            "Worked with designers and product teams to deliver user-focused features."
         ],
         "technologies": ["React", "Redux", "TypeScript", "REST APIs", "C#"]
     },
     {
-        "title": "Software developer (Frontend lead)",
+        "title": "Software Developer (Frontend Lead)",
         "organization": "University of Victoria",
         "department": "University Systems",
         "location": "Victoria, BC",
         "dates": "April 2016 to October 2019",
         "duties": [
-            "Led frontend development for an internal grant application and management system.",
-            "Introduced automated frontend testing.",
-            "Developed maintainable UI architecture integrated with enterprise systems."
+            "Led frontend development for the university's grant application and management system, integrated with enterprise systems.",
+            "Introduced automated frontend testing, taking the system from no tests to ~100 run on every change."
         ],
         "technologies": ["JavaScript", "Grails", "HTML", "CSS"]
     },
@@ -50,7 +48,7 @@
         "dates": "October 2011 to April 2016",
         "duties": [
             "Redeveloped legacy PHP applications to improve maintainability and accessibility.",
-            "Developed internal web applications and forms used across departments."
+            "Built internal web applications and forms used across departments."
         ],
         "technologies": ["PHP", "JavaScript", "HTML", "CSS", "MySQL"]
     }

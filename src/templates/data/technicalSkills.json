@@ -8,7 +8,7 @@
     {
         "category": "Frontend Architecture",
         "skills": [
-            "Component-driven development", "reusable component libraries", "design system implementation", "performance optimization"
+            "Component-driven development", "reusable component libraries", "design system implementation", "accessibility (WCAG)", "performance optimization"
         ]
     },
     {
@@ -21,6 +21,18 @@
         "category": "Testing & Tooling",
         "skills": [
             "React Testing Library", "Vitest", "Playwright", "axe-core", "Cypress", "Webpack", "Vite", "GitHub Actions", "Git", "ESLint"
+        ]
+    },
+    {
+        "category": "Documentation",
+        "skills": [
+            "Technical writing", "user guides", "help systems", "procedures manuals", "content management systems"
+        ]
+    },
+    {
+        "category": "Languages",
+        "skills": [
+            "English (native)", "French (intermediate)"
         ]
     }
 ]

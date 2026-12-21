@@ -3,16 +3,16 @@
 {% block head %}
 <title>Craig McNaughton | Senior Software Developer | React & Modern Web Applications</title>
 
-<meta name="description" content="Senior software developer specializing in React, Redux, and modern web architecture with strong Ruby on Rails backend experience and focus on accessibility.">
+<meta name="description" content="Senior software developer specializing in React and TypeScript frontends on Ruby on Rails, with a focus on accessibility, maintainable architecture and documentation.">
 <meta property="og:title" content="Craig McNaughton – Senior Software Developer">
-<meta property="og:description" content="Senior software developer focused on frontend architecture, accessibility, and modern web applications with Ruby on Rails backend experience.">
+<meta property="og:description" content="Senior software developer specializing in React and TypeScript frontends on Ruby on Rails, with a focus on accessibility, maintainable architecture and documentation.">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Craig McNaughton",
-  "jobTitle": "Senior Frontend Software Developer",
+  "jobTitle": "Senior Software Developer",
   "url": "https://www.craigmcn.com",
   "image": "https://www.craigmcn.com/img/profile.jpg",
   "email": "mailto:craig@craigmcnaughton.ca",
@@ -35,8 +35,10 @@
     "Web Accessibility",
     "REST APIs",
     "UI Development",
-    "Component Libraries"
+    "Component Libraries",
+    "Technical Writing"
   ],
+  "knowsLanguage": ["English", "French"],
   "alumniOf": [
     {
       "@type": "CollegeOrUniversity",
@@ -46,11 +48,7 @@
       "@type": "CollegeOrUniversity",
       "name": "Humber College Institute of Technology & Advanced Learning"
     }
-  ],
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Animikii"
-  }
+  ]
 }
 </script>
 {% endblock %}
@@ -68,22 +66,12 @@
 
     <section class="mt-6">
         <h2 class="uppercase py-2 text-gray-700">Professional Summary</h2>
-        <p>Senior Software Developer specializing in frontend development with React, Redux, JavaScript, and TypeScript.
-            Experienced in designing reusable component architectures, implementing design systems from Figma, and
-            building accessible web applications that meet WCAG standards. Strong full-stack background with Ruby on
-            Rails and REST APIs.</p>
-        <p>Technical lead experienced working with small Agile teams, mentoring developers, and delivering maintainable
-            software systems.</p>
-    </section>
-
-    <section class="mt-6 border-t">
-        <h2 class="uppercase py-2 text-gray-700">Selected Engineering Achievements</h2>
-        {% set achievementsData %}
-        {% include 'data/achievements.json' %}
-        {% endset %}
-        {% import 'macros/achievements.njk' as achievements %}
-        {% set compiled = (achievementsData | json) %}
-        {{ achievements.achievementsSection(compiled) }}
+        <p>Senior software developer with 15+ years building web applications, specializing in React and TypeScript
+            frontends on Ruby on Rails backends. Leads small Agile teams, turns Figma designs into reusable, accessible
+            (WCAG) components, and modernizes legacy systems. Trained as a technical writer, and writes the documentation
+            that keeps a product usable and a codebase maintainable.</p>
+        <p>Most recently led a team of 3 on an LMS serving ~1,000 learners a week, upgraded it from Rails 3 to 7 in
+            3 months, and replaced its scattered help content with a searchable documentation system.</p>
     </section>
 
     <section class="mt-6 border-t">
@@ -109,11 +97,18 @@
         {{ employment.employmentSection(items) }}
         {% endfor %}
 
-        <h3 class="text-sm uppercase py-2 text-gray-700">Additional Earlier Experience</h3>
-        <ul class="list-inside list-square">
-            <li>Programmer (University of Saskatchewan)</li>
-            <li>Web Developer / Technical Writer (Self-employed)</li>
-            <li>Senior Web Publisher / Business Specialist / Call Centre Specialist (CIBC)</li>
+        <h3 class="text-sm uppercase py-2 text-gray-700">Additional Earlier Experience (2001 to 2011)</h3>
+        <ul class="list-square ml-4">
+            <li><span class="font-bold">Programmer, Information Strategy and Analytics, University of
+                Saskatchewan</span> (2009 to 2011): Handled information requests and issue tracking; wrote user
+                guides and documentation.</li>
+            <li><span class="font-bold">Web Developer / Technical Writer, self-employed</span> (2008 to 2015)
+                <span class="font-bold">and Externalgateway.com</span> (2004 to 2010): Built client websites;
+                doubled Externalgateway's client base through outreach.</li>
+            <li><span class="font-bold">CIBC, Toronto</span> (2001 to 2008): Promoted from bilingual call centre
+                specialist to Senior Web Publisher. Led the department's documentation migration. Published
+                procedures manuals through a SQL Server CMS and maintained its ASP templates and CSS. Won several
+                performance awards, including Top Performer.</li>
         </ul>
 
     </section>
