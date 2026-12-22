@@ -8,6 +8,7 @@ CLAUDE.md holds current state only. Put dated write-ups of what a change or `/ch
 - `src/pages/resume.html` plus `src/templates/data/employment.json` and `technicalSkills.json` (rendered by the macros in `src/templates/macros/`)
 - **The Word document is the source of the PDF**, not this page. Craig edits it by hand and keeps the two in sync; when the web resume changes, give him the matching text to paste into Word
 - The printed/PDF version must stay **within 2 pages**
+- **LinkedIn is the third copy:** its text lives in `~/Documents/Resumes and Cover Letters/LinkedIn.md`, with the same facts and more room (older roles in full, first-person About). Change all three together
 - Bullets lead with outcomes and use only numbers Craig has supplied: never invent figures
 - Web dates use months ("October 2021 to December 2026"); Word uses years. Intentional
 - The Languages skills line (English, French) is on the web page only: it was cut from Word to fit 2 pages
