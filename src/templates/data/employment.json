@@ -22,7 +22,7 @@
         "location": "Victoria, BC",
         "dates": "October 2019 to October 2021",
         "duties": [
-            "Built responsive interfaces in React, Redux and TypeScript for BC's online post-secondary application service.",
+            "Built responsive interfaces in React, Redux and TypeScript for post-secondary education planning tools used across BC.",
             "Integrated frontend applications with REST microservices and contributed to backend services in C# and .NET.",
             "Worked with designers and product teams to deliver user-focused features."
         ],
